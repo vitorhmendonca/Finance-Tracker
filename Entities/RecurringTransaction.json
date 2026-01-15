@@ -1,0 +1,86 @@
+{
+    "name": "RecurringTransaction",
+    "type": "object",
+    "properties": {
+        "type": {
+            "type": "string",
+            "enum": [
+                "income",
+                "expense"
+            ],
+            "description": "Transaction type"
+        },
+        "amount": {
+            "type": "number",
+            "description": "Transaction amount"
+        },
+        "category": {
+            "type": "string",
+            "description": "Transaction category"
+        },
+        "frequency": {
+            "type": "string",
+            "enum": [
+                "daily",
+                "weekly",
+                "biweekly",
+                "monthly",
+                "quarterly",
+                "yearly"
+            ],
+            "description": "How often this transaction repeats"
+        },
+        "start_date": {
+            "type": "string",
+            "format": "date",
+            "description": "When recurring starts"
+        },
+        "end_date": {
+            "type": "string",
+            "format": "date",
+            "description": "When recurring ends (optional)"
+        },
+        "next_occurrence": {
+            "type": "string",
+            "format": "date",
+            "description": "Next scheduled transaction date"
+        },
+        "notes": {
+            "type": "string",
+            "description": "Optional notes"
+        },
+        "is_active": {
+            "type": "boolean",
+            "default": true,
+            "description": "Whether this recurring transaction is active"
+        },
+        "is_bill": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether this is a bill (requires payment tracking)"
+        },
+        "is_paid": {
+            "type": "boolean",
+            "default": false,
+            "description": "Payment status for current period (bills only)"
+        },
+        "auto_pay": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether bill has auto-pay enabled (bills only)"
+        },
+        "reminder_days": {
+            "type": "number",
+            "default": 3,
+            "description": "Days before due date to send reminder (bills only)"
+        }
+    },
+    "required": [
+        "type",
+        "amount",
+        "category",
+        "frequency",
+        "start_date",
+        "next_occurrence"
+    ]
+}

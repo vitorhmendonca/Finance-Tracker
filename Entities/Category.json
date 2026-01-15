@@ -1,0 +1,50 @@
+{
+    "name": "Category",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "Category name"
+        },
+        "type": {
+            "type": "string",
+            "enum": [
+                "income",
+                "expense",
+                "both"
+            ],
+            "default": "expense",
+            "description": "Category type"
+        },
+        "icon": {
+            "type": "string",
+            "description": "Icon name from lucide-react"
+        },
+        "color": {
+            "type": "string",
+            "enum": [
+                "blue",
+                "green",
+                "slate",
+                "orange",
+                "pink",
+                "red",
+                "yellow",
+                "indigo",
+                "teal",
+                "cyan"
+            ],
+            "default": "blue",
+            "description": "Category color"
+        },
+        "is_default": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether this is a default category"
+        }
+    },
+    "required": [
+        "name",
+        "type"
+    ]
+}

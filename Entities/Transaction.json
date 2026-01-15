@@ -1,0 +1,50 @@
+{
+    "name": "Transaction",
+    "type": "object",
+    "properties": {
+        "type": {
+            "type": "string",
+            "enum": [
+                "income",
+                "expense"
+            ],
+            "description": "Transaction type"
+        },
+        "amount": {
+            "type": "number",
+            "description": "Transaction amount"
+        },
+        "category": {
+            "type": "string",
+            "enum": [
+                "food",
+                "transport",
+                "rent",
+                "utilities",
+                "entertainment",
+                "health",
+                "education",
+                "salary",
+                "freelance",
+                "investment",
+                "other"
+            ],
+            "description": "Transaction category"
+        },
+        "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Transaction date"
+        },
+        "notes": {
+            "type": "string",
+            "description": "Optional notes"
+        }
+    },
+    "required": [
+        "type",
+        "amount",
+        "category",
+        "date"
+    ]
+}

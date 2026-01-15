@@ -1,0 +1,57 @@
+{
+    "name": "Investment",
+    "type": "object",
+    "properties": {
+        "asset_name": {
+            "type": "string",
+            "description": "Asset name or ticker symbol"
+        },
+        "asset_type": {
+            "type": "string",
+            "enum": [
+                "stock",
+                "bond",
+                "crypto",
+                "etf",
+                "mutual_fund",
+                "real_estate",
+                "cdb",
+                "other"
+            ],
+            "description": "Type of investment"
+        },
+        "quantity": {
+            "type": "number",
+            "description": "Number of shares/units"
+        },
+        "purchase_price": {
+            "type": "number",
+            "description": "Purchase price per unit"
+        },
+        "purchase_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date of purchase"
+        },
+        "current_price": {
+            "type": "number",
+            "description": "Current price per unit (updated periodically)"
+        },
+        "last_updated": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Last price update timestamp"
+        },
+        "notes": {
+            "type": "string",
+            "description": "Optional notes about the investment"
+        }
+    },
+    "required": [
+        "asset_name",
+        "asset_type",
+        "quantity",
+        "purchase_price",
+        "purchase_date"
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "name": "BalanceSnapshot",
+    "type": "object",
+    "properties": {
+        "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date of the snapshot"
+        },
+        "total_balance": {
+            "type": "number",
+            "description": "Total liquid balance (income - expenses)"
+        },
+        "investment_value": {
+            "type": "number",
+            "description": "Total investment portfolio value"
+        },
+        "net_worth": {
+            "type": "number",
+            "description": "Total net worth (balance + investments)"
+        }
+    },
+    "required": [
+        "date",
+        "total_balance",
+        "investment_value",
+        "net_worth"
+    ]
+}

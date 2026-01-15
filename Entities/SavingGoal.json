@@ -1,0 +1,56 @@
+{
+    "name": "SavingsGoal",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "Goal name (e.g., Down Payment, Vacation)"
+        },
+        "target_amount": {
+            "type": "number",
+            "description": "Target savings amount"
+        },
+        "current_amount": {
+            "type": "number",
+            "default": 0,
+            "description": "Current saved amount"
+        },
+        "target_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Target completion date"
+        },
+        "category": {
+            "type": "string",
+            "description": "Optional linked transaction category"
+        },
+        "color": {
+            "type": "string",
+            "enum": [
+                "blue",
+                "green",
+                "slate",
+                "orange",
+                "pink",
+                "red"
+            ],
+            "default": "blue",
+            "description": "Goal color for visualization"
+        },
+        "status": {
+            "type": "string",
+            "enum": [
+                "active",
+                "completed",
+                "paused"
+            ],
+            "default": "active",
+            "description": "Goal status"
+        }
+    },
+    "required": [
+        "name",
+        "target_amount",
+        "target_date"
+    ]
+}

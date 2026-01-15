@@ -1,0 +1,33 @@
+{
+    "name": "Budget",
+    "type": "object",
+    "properties": {
+        "category": {
+            "type": "string",
+            "enum": [
+                "food",
+                "transport",
+                "rent",
+                "utilities",
+                "entertainment",
+                "health",
+                "education",
+                "other"
+            ],
+            "description": "Budget category"
+        },
+        "monthly_limit": {
+            "type": "number",
+            "description": "Monthly spending limit for this category"
+        },
+        "month_year": {
+            "type": "string",
+            "description": "Month and year in YYYY-MM format"
+        }
+    },
+    "required": [
+        "category",
+        "monthly_limit",
+        "month_year"
+    ]
+}
